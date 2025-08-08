@@ -1,4 +1,4 @@
-@media (min-width: 360px) {
+/* @media (min-width: 360px) {
   header {
     gap: 20px;
   }
@@ -50,18 +50,14 @@
 @media (min-width: 481px) and (max-width: 1200px) {
 }
 
-@media screen and (min-width: 600px) and (max-width: 900px) {
-  header {
-    gap: 20px;
-  }
-
+@media (min-width: 600px) and (max-width: 900px) {
   .navbar {
     position: fixed;
     top: 0;
     width: 100%;
     z-index: 50;
 
-    background-color: red;
+    background-color: rgb(181, 133, 133);
 
     padding: 1rem 0;
     box-sizing: border-box;
@@ -76,14 +72,14 @@
     color: #f9faf8;
     font-size: 24px;
     font-family: "Roboto";
-    margin-left: 90px;
+    margin-left: 10px;
     font-style: normal;
   }
 
   .nav-links {
     list-style: none;
     display: flex;
-    gap: 50px;
+    gap: 30px;
     margin-right: 90px;
   }
 
@@ -106,4 +102,4 @@
 }
 
 @media (min-width: 1601px) {
-}
+} */
